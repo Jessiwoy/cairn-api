@@ -50,3 +50,17 @@ Motivo:
 
 - Permitir validacao rapida da API sem depender ainda do banco.
 - Preparar o Epico 2 com modelagem relacional ja iniciada e validada por `prisma validate`.
+
+## 2026-05-27: Seed inicial de catalogo
+
+Decisao:
+
+- Criar seed basico com categorias outdoor e produtos premium plausiveis.
+- Criar usuario admin local `admin@cairn.local` apenas para ambiente de desenvolvimento.
+- Manter o Prisma Client gerado fora do Git e regenerado por `postinstall`.
+
+Motivo:
+
+- Ajudar a validar catalogo, variantes e futuras rotas admin sem depender de mock data do frontend.
+- Manter dados iniciais coerentes com o posicionamento premium outdoor do CAIRN.
+- Evitar versionar codigo gerado pelo Prisma.

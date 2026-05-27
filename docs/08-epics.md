@@ -49,7 +49,7 @@ Inclui:
 
 Estado inicial:
 
-Pendente.
+Em andamento: schema inicial, migration SQL inicial, Prisma Client e seed basico foram preparados. A aplicacao da migration depende de um `DATABASE_URL` PostgreSQL valido.
 
 ## Epico 3: Autenticacao e Usuarios
 

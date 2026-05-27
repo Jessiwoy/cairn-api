@@ -40,7 +40,7 @@ npm run typecheck
 npm start
 ```
 
-Executa `dist/server.js` depois do build.
+Executa `dist/src/server.js` depois do build.
 
 ## Prisma
 
@@ -60,6 +60,12 @@ Abrir Prisma Studio:
 
 ```bash
 npm run prisma:studio
+```
+
+Rodar seed basico:
+
+```bash
+npm run prisma:seed
 ```
 
 Validar schema Prisma:
